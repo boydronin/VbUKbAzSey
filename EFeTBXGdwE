@@ -1,0 +1,11 @@
+from random import randint
+
+numbers = []
+
+for _ in range(15):
+    numbers.append(randint(1, 100))
+
+odd_numbers = [num for num in numbers if num % 2 != 0]
+
+print("List of random numbers:", numbers)
+print("List of odd numbers:", odd_numbers)
